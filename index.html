@@ -142,6 +142,56 @@
 </section>
 
 <section class="section approach dark" id="approach">
+  
+<svg class="approach-lights"
+     viewBox="0 0 1440 400"
+     preserveAspectRatio="none"
+     aria-hidden="true">
+
+  <defs>
+    <filter id="approach-glow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+
+    <path id="approach-curve1"
+          d="M-100 430 C450 290 950 390 1540 40"
+          pathLength="1000"/>
+
+    <path id="approach-curve2"
+          d="M-100 460 C550 340 1000 350 1540 100"
+          pathLength="1000"/>
+
+    <path id="approach-curve3"
+          d="M-100 490 C650 390 1100 330 1540 160"
+          pathLength="1000"/>
+  </defs>
+
+  <g class="approach-trail-base">
+    <use href="#approach-curve1"/>
+    <use href="#approach-curve2"/>
+    <use href="#approach-curve3"/>
+  </g>
+
+  <g class="approach-trail-glow">
+    <use href="#approach-curve1"
+         class="approach-pulse"/>
+    <use href="#approach-curve2"
+         class="approach-pulse approach-delay-1"/>
+    <use href="#approach-curve3"
+         class="approach-pulse approach-delay-2"/>
+  </g>
+
+  <g class="approach-trail-light">
+    <use href="#approach-curve1"
+         class="approach-pulse"/>
+    <use href="#approach-curve2"
+         class="approach-pulse approach-delay-1"/>
+    <use href="#approach-curve3"
+         class="approach-pulse approach-delay-2"/>
+  </g>
+
+</svg>
+
   <div class="container split">
     <div class="reveal">
       <span class="eyebrow">03 / Investment approach</span>

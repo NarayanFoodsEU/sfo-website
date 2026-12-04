@@ -415,3 +415,98 @@ footer {
   }
 }
 
+
+/* ==================================
+   INVESTMENT APPROACH — GOLDEN LIGHTS
+   ================================== */
+
+.approach {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.approach > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.approach-lights {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 55%;
+  z-index: 1;
+  pointer-events: none;
+  fill: none;
+}
+
+.approach-trail-base {
+  stroke: #C6B17D;
+  stroke-width: 0.8;
+  opacity: 0.4;
+}
+
+.approach-trail-glow {
+  stroke: #FFD98C;
+  stroke-width: 7;
+  filter: url(#approach-glow);
+  opacity: 0.8;
+}
+
+.approach-trail-light {
+  stroke: #FFF2CD;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.approach-pulse {
+  stroke-dasharray: 65 1135;
+  animation: approachLightFlow 12s linear infinite;
+}
+
+.approach-delay-1 {
+  animation-delay: -4s;
+}
+
+.approach-delay-2 {
+  animation-delay: -8s;
+}
+
+@keyframes approachLightFlow {
+  from {
+    stroke-dashoffset: 1200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 760px) {
+  .approach-lights {
+    height: 25%;
+    opacity: 0.65;
+  }
+
+  .approach {
+    padding-bottom: 130px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-pulse {
+    animation: none;
+  }
+
+  .approach-trail-glow,
+  .approach-trail-light {
+    display: none;
+  }
+}
+
+

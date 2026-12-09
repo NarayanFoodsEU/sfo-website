@@ -512,3 +512,132 @@ footer {
     display: none;
   }
 }
+
+
+/* ==================================
+   OUR TEAM — SPECIALISED EXPERIENCE
+   ================================== */
+
+#team {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 700px;
+  padding: 140px 0;
+  display: grid;
+  align-items: center;
+  background: #08272E;
+  color: #F4F0E7;
+}
+
+.team-visual {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      #08272E 0%,
+      rgba(8, 39, 46, 0.85) 35%,
+      rgba(8, 39, 46, 0) 75%
+    ),
+    url("assets/team.webp") right center / cover no-repeat;
+}
+
+.team-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 45px;
+  padding-right: 32%;
+}
+
+.team-heading h2 {
+  font-size: clamp(36px, 3.8vw, 64px);
+  line-height: 1.15;
+}
+
+.team-heading .eyebrow {
+  color: #C6B17D;
+}
+
+.team-copy {
+  border-left: 1px solid rgba(198, 177, 125, 0.4);
+  padding-left: 35px;
+}
+
+.team-copy p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.team-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+  .team-layout {
+    grid-template-columns: 1fr;
+    padding-right: 38%;
+    gap: 20px;
+  }
+
+  .team-copy {
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  #team {
+    min-height: auto;
+    padding: 85px 0 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .team-layout {
+    order: 1;
+    grid-template-columns: 1fr;
+    padding-right: 0;
+    gap: 20px;
+  }
+
+  .team-heading h2 {
+    font-size: clamp(36px, 9vw, 54px);
+  }
+
+  .team-copy {
+    border-left: none;
+    border-top: 1px solid #C6B17D55;
+    padding: 25px 0 0;
+  }
+
+  .team-copy p {
+    font-size: 16px;
+  }
+
+  .team-visual {
+    order: 2;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 380px;
+    margin-top: 30px;
+    background:
+      linear-gradient(
+        180deg,
+        #08272E,
+        transparent 30%
+      ),
+      url("assets/team.webp") right center / cover no-repeat;
+  }
+}
+

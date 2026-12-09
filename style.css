@@ -641,3 +641,127 @@ footer {
   }
 }
 
+
+/* ==================================
+   SFO — CORPORATE FOOTER
+   ================================== */
+
+.site-footer {
+  background: #08272E;
+  color: #F4F0E7;
+  padding: 80px 0 30px;
+  border-top: 1px solid rgba(198, 177, 125, 0.2);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  align-items: start;
+  gap: 60px;
+  padding-bottom: 65px;
+}
+
+.footer-brand img {
+  width: 230px;
+  max-width: 100%;
+  margin-bottom: 25px;
+}
+
+.footer-brand p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #B5C4C3;
+  margin: 0;
+}
+
+.site-footer h3 {
+  color: #C6B17D;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 22px;
+}
+
+.footer-address address,
+.footer-contact a {
+  font-size: 15px;
+  font-style: normal;
+  line-height: 1.9;
+  color: #F4F0E7;
+}
+
+.footer-contact a {
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: #C6B17D;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(198, 177, 125, 0.25);
+  font-size: 12px;
+  color: #B5C4C3;
+}
+
+.footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #C6B17D;
+}
+
+.footer-top .arrow-icon {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.footer-top:hover .arrow-icon {
+  transform: translateY(-4px);
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .footer-grid {
+    gap: 30px;
+  }
+
+  .footer-brand img {
+    width: 190px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  .site-footer {
+    padding: 60px 0 25px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+  }
+
+  .footer-brand img {
+    width: 210px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 11px;
+  }
+}
+
+
